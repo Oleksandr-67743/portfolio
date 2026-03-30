@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="pl">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CV - Oleksandr Andriichuk</title>
-    <link rel="stylesheet" href="./red.css" />
+    <link id="theme-style" rel="stylesheet" href="./green.css" />
   </head>
   <body>
     <header>
@@ -14,6 +14,10 @@
       />
       <h1>Oleksandr Andriichuk</h1>
       <h2>Blockchain Developer</h2>
+      <div style="margin-top: 10px;">
+        <button id="theme-btn">Change theme to red</button>
+        <button id="toggle-experience-btn">Hide "Experience"</button>
+      </div>
     </header>
 
     <table>
@@ -50,7 +54,7 @@
         </td>
       </tr>
 
-      <tr>
+      <tr id="experience-section">
         <td>Experience</td>
         <td>
           <strong>Unknown Labs</strong> (07.2025 – Present)<br />
@@ -79,5 +83,6 @@
         </td>
       </tr>
     </table>
+    <script src="./script.js"></script>
   </body>
 </html>
