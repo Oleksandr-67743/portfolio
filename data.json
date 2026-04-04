@@ -1,0 +1,57 @@
+{
+  "profile": {
+    "name": "Oleksandr Andriichuk",
+    "role": "Blockchain Developer",
+    "image": "https://pbs.twimg.com/profile_images/1921770226909151232/W6LvPImN_400x400.jpg"
+  },
+  "contact": {
+    "email": "olexandrandrichuk@gmail.com",
+    "github": {
+      "name": "Dru1DD",
+      "url": "https://github.com/Dru1DD"
+    },
+    "linkedin": {
+      "name": "Oleksandr Andriichuk",
+      "url": "https://www.linkedin.com/in/oleksandr-andriichuk-7ba94b224/"
+    },
+    "telegram": {
+      "name": "@Dru1DD",
+      "url": "https://t.me/Dru1DD"
+    },
+    "x": {
+      "name": "@Dru1DDDD",
+      "url": "https://x.com/Dru1DDDD"
+    }
+  },
+  "skills": {
+    "Programming": "TypeScript, JavaScript, Solidity, Rust",
+    "Front-end": "React, Next.js, Redux, Zustand, Tailwind",
+    "Back-end": "Node.js, NestJS, PostgreSQL, Redis",
+    "Blockchain": "Solana, EVM, Web3.js",
+    "DevOps": "Docker, Git"
+  },
+  "experience": [
+    {
+      "company": "Unknown Labs",
+      "period": "07.2025 – Present",
+      "description": "Token launch platform on Solana"
+    },
+    {
+      "company": "Toby",
+      "period": "03.2025 – 06.2025",
+      "description": "AI agent for liquidity management"
+    },
+    {
+      "company": "Bakstag",
+      "period": "06.2024 – 05.2025",
+      "description": "Cross-chain OTC marketplace"
+    }
+  ],
+  "education": "Bachelor's Degree — Computer Science",
+  "languages": {
+    "English": "B2",
+    "Polish": "B2",
+    "Ukrainian": "C2",
+    "Russian": "C1"
+  }
+}

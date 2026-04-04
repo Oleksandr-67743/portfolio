@@ -83,3 +83,49 @@ button {
 button:hover {
   background-color: #2e7d32;
 }
+
+.contact-form-container {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-top: 30px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid #388e3c;
+}
+
+.contact-form-container h3 {
+  margin-top: 0;
+  color: #1b3d1b;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #c8e6c9;
+  border-radius: 4px;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #388e3c;
+  box-shadow: 0 0 3px rgba(56, 142, 60, 0.5);
+}
+
+.error-msg {
+  color: #d32f2f;
+  font-size: 13px;
+  margin-top: 5px;
+}

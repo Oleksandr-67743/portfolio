@@ -8,13 +8,10 @@
   </head>
   <body>
     <header>
-      <img
-        src="https://pbs.twimg.com/profile_images/1921770226909151232/W6LvPImN_400x400.jpg"
-        alt="Oleksandr Andriichuk"
-      />
-      <h1>Oleksandr Andriichuk</h1>
-      <h2>Blockchain Developer</h2>
-      <div style="margin-top: 10px;">
+      <img id="profile-image" src="" alt="Profile Image" />
+      <h1 id="profile-name"></h1>
+      <h2 id="profile-role"></h2>
+      <div style="margin-top: 10px">
         <button id="theme-btn">Change theme to red</button>
         <button id="toggle-experience-btn">Hide "Experience"</button>
       </div>
@@ -28,61 +25,88 @@
 
       <tr>
         <td>Contact</td>
-        <td>
-          Email:
-          <a href="mailto:olexandrandrichuk@gmail.com"
-            >olexandrandrichuk@gmail.com</a
-          ><br />
-          GitHub: <a href="https://github.com/Dru1DD">Dru1DD</a><br />
-          LinkedIn:
-          <a href="https://www.linkedin.com/in/oleksandr-andriichuk-7ba94b224/"
-            >Oleksandr Andriichuk</a
-          ><br />
-          Telegram: <a href="https://t.me/Dru1DD">@Dru1DD</a><br />
-          X: <a href="https://x.com/Dru1DDDD">@Dru1DDDD</a>
-        </td>
+        <td id="contact-details"></td>
       </tr>
 
       <tr>
         <td>Skills</td>
-        <td>
-          Programming: TypeScript, JavaScript, Solidity, Rust<br />
-          Front-end: React, Next.js, Redux, Zustand, Tailwind<br />
-          Back-end: Node.js, NestJS, PostgreSQL, Redis<br />
-          Blockchain: Solana, EVM, Web3.js<br />
-          DevOps: Docker, Git
-        </td>
+        <td id="skills-details"></td>
       </tr>
 
       <tr id="experience-section">
         <td>Experience</td>
-        <td>
-          <strong>Unknown Labs</strong> (07.2025 – Present)<br />
-          Token launch platform on Solana<br /><br />
-
-          <strong>Toby</strong> (03.2025 – 06.2025)<br />
-          AI agent for liquidity management<br /><br />
-
-          <strong>Bakstag</strong> (06.2024 – 05.2025)<br />
-          Cross-chain OTC marketplace
-        </td>
+        <td id="experience-details"></td>
       </tr>
 
       <tr>
         <td>Education</td>
-        <td>Bachelor's Degree — Computer Science</td>
+        <td id="education-details"></td>
       </tr>
 
       <tr>
         <td>Languages</td>
-        <td>
-          English: B2<br />
-          Polish: B2<br />
-          Ukrainian: C2<br />
-          Russian: C1
-        </td>
+        <td id="languages-details"></td>
       </tr>
     </table>
-    <script src="./script.js"></script>
+
+    <div class="contact-form-container">
+      <h3>Contact Me</h3>
+      <form id="contact-form">
+        <div class="form-group">
+          <label for="first-name">First Name:</label>
+          <input type="text" id="first-name" />
+          <div class="error-msg" id="error-first-name"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="last-name">Last Name:</label>
+          <input type="text" id="last-name" />
+          <div class="error-msg" id="error-last-name"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" />
+          <div class="error-msg" id="error-email"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message:</label>
+          <textarea id="message" rows="4"></textarea>
+          <div class="error-msg" id="error-message"></div>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <div class="contact-form-container">
+      <h3>CV Notes</h3>
+      <form id="notes-form">
+        <div class="form-group">
+          <label for="note-title">Title:</label>
+          <input type="text" id="note-title" />
+          <div class="error-msg" id="error-note-title"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="note-body">Note:</label>
+          <textarea id="note-body" rows="4"></textarea>
+          <div class="error-msg" id="error-note-body"></div>
+        </div>
+
+        <button type="submit">Save Note</button>
+      </form>
+    </div>
+
+    <div class="contact-form-container" style="margin-top: 20px">
+      <h3>My Notes</h3>
+      <div id="notes-list"></div>
+    </div>
+
+    <!-- Static notification container -->
+    <div id="notification-container" style="position: fixed; top: 20px; right: 20px; z-index: 1000; display: none; padding: 15px; border-radius: 4px; color: white; font-weight: bold;"></div>
+
+    <script type="module" src="./script.js"></script>
   </body>
 </html>
